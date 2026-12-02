@@ -4,4 +4,6 @@ allowBuilds:
   '@parcel/watcher': false
   sharp: false
   unrs-resolver: false
+minimumReleaseAgeExclude:
+  - globals@17.15.0
 storeDir: D:\.pnpm-store

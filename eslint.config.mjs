@@ -8,6 +8,10 @@ import reactHooks from "eslint-plugin-react-hooks";
 
 export default [
     {
+        // generated 는 openapi-generator 산출물, .next 는 빌드 산출물이라 린트 대상에서 제외한다.
+        ignores: ["generated/**", ".next/**"],
+    },
+    {
         files: ["**/*.ts", "**/*.tsx", "**/*.js", "**/*.jsx"],
 
         plugins: {
