@@ -195,11 +195,7 @@ const Product = (Props: { categoryId: string }) => {
           </div>
         )}
         <div className={styles.sortWrap}>
-          <select
-            className={styles.sortSelect}
-            value={sort}
-            onChange={(e) => setSort(e.target.value)}
-          >
+          <select className={styles.sortSelect} value={sort} onChange={(e) => setSort(e.target.value)}>
             <option value="">신상품순</option>
             <option value="PRICE_ASC">낮은 가격순</option>
             <option value="PRICE_DESC">높은 가격순</option>
@@ -207,7 +203,7 @@ const Product = (Props: { categoryId: string }) => {
           </select>
           <span className={styles.sortArrow}>
             <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
-              <path d="M1 1l4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"/>
+              <path d="M1 1l4 4 4-4" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
             </svg>
           </span>
         </div>
